@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Burrowlight · Politique de confidentialité</title>
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.woff") format("woff"); font-weight: 300 700; font-display: swap; }
+  @font-face { font-family: "Nunito"; src: url("fonts/Nunito.woff") format("woff"); font-weight: 200 1000; font-display: swap; }
+  /* game palette (lib/ui/theme.dart): ink, panel, yellow, cream, crystal */
+  :root { --ink: #2b1b12; --panel: #4a2e1c; --gold: #f2b52e; --cream: #fff4dc; --white: #ffffff; --secondary: #6b4a33; --crystal: #5bc8f5; --link: #7a4b2a;
+          --display: "Fredoka", "Nunito", system-ui, sans-serif; --body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font: 17px/1.6 var(--body); }
+  .door { background: linear-gradient(#5a3a24, #3a2416); color: var(--white); border-bottom: 6px solid var(--ink); position: relative; }
+  .door-in, .langs, main, footer { max-width: 720px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
+  .door-in { padding-top: 22px; padding-bottom: 30px; }
+  .studio { display: block; width: 72px; margin-bottom: 14px; }
+  .studio img { display: block; width: 72px; height: auto; }
+  .plate { display: inline-block; font: 900 12px/1 var(--body); letter-spacing: .12em; background: var(--gold); color: var(--ink); padding: 7px 13px; border-radius: 999px; border: 2px solid var(--ink); }
+  .name { display: flex; align-items: center; gap: 14px; margin-top: 16px; }
+  .name img { width: 60px; height: 60px; border-radius: 15px; border: 2px solid var(--ink); flex: none; }
+  .name h1 { font: 700 30px/1 var(--display); margin: 0; }
+  .name p { font: 600 17px/1.3 var(--display); color: var(--gold); margin: 6px 0 0; }
+  .lamp { position: absolute; right: max(24px, env(safe-area-inset-right)); bottom: -17px; width: 30px; height: 30px; border-radius: 50%; background: var(--crystal); border: 2px solid var(--ink); box-shadow: 0 0 18px 4px rgba(91,200,245,.55); }
+  .langs { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 18px; padding-bottom: 4px; }
+  .langs a, .langs strong { font: 800 14px/1 var(--body); padding: 8px 12px; border-radius: 999px; text-decoration: none; }
+  .langs a { color: var(--secondary); }
+  .langs a:hover, .langs a:focus-visible { background: var(--white); }
+  .langs strong { background: var(--ink); color: var(--white); }
+  main { padding-top: 6px; padding-bottom: 12px; }
+  .meta { color: var(--secondary); font-size: 14px; margin: 8px 0 14px; }
+  .brief ul { list-style: none; padding: 0; margin: 0 0 8px; }
+  .brief li { position: relative; padding-left: 32px; margin: 0 0 8px; font-weight: 700; }
+  .brief li::before { content: ""; position: absolute; left: 0; top: .2em; width: 22px; height: 22px; border-radius: 50%; background: var(--panel); }
+  .brief li::after { content: ""; position: absolute; left: 7px; top: calc(.2em + 5px); width: 6px; height: 10px; border: solid var(--gold); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+  .intro { margin: 0 0 14px; }
+  section { background: var(--white); border-radius: 20px; border: 2px solid #ecdcbc; padding: 16px 18px 8px; margin: 0 0 12px; }
+  h2 { font: 600 20px/1.25 var(--display); color: var(--panel); margin: 0 0 6px; text-wrap: balance; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 0 0 10px; }
+  a { color: var(--link); font-weight: 800; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+  footer { padding-top: 6px; padding-bottom: 28px; font-size: 14px; color: var(--secondary); display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  @media (max-width: 420px) { .name h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<header class="door">
+  <div class="door-in">
+    <a class="studio" href="https://mike7515.github.io/"><img src="logo.svg" alt="mike7515" width="72" height="42"></a>
+    <span class="plate">MINE DEFENSE</span>
+    <div class="name"><img src="icon.png" alt="" width="60" height="60"><div><h1>Burrowlight</h1><p>Politique de confidentialité</p></div></div>
+  </div>
+  <span class="lamp" aria-hidden="true"></span>
+</header>
+  <nav class="langs" aria-label="Language"><a href="index.html" lang="en">English</a><a href="it.html" lang="it">Italiano</a><a href="es.html" lang="es">Español</a><strong>Français</strong><a href="de.html" lang="de">Deutsch</a><a href="pt.html" lang="pt">Português</a></nav>
+<main>
+  <p class="meta">Dernière mise à jour : 26 novembre 2026</p>
+    <section class="brief">
+      <h2>En bref</h2>
+      <ul><li>Aucun compte à créer</li><li>Ta progression reste sur ton appareil</li><li>Les pubs sont fournies par Google : tu choisis ce qu'elles peuvent utiliser</li><li>Les achats passent par l'App Store ou Google Play : nous ne recevons jamais tes données de paiement</li></ul>
+    </section>
+  <p class="intro">Cette page explique quelles données le jeu Burrowlight – Mine Defense pour iPhone, iPad et Android utilise, pourquoi, et avec qui elles sont partagées.</p>
+    <section>
+      <h2>Qui est responsable</h2>
+      <p>Michele Melluso, développeur indépendant. Contact : <a href="mailto:mike7515.dev@gmail.com">mike7515.dev@gmail.com</a></p>
+    </section>
+    <section>
+      <h2>Ce que le jeu enregistre</h2>
+      <p>Dans la mémoire de l'appareil, le jeu garde seulement :</p>
+      <ul>
+        <li>les niveaux débloqués et les étoiles gagnées ;</li>
+        <li>les réglages (langue, musique, effets sonores, vibration, tutoriel déjà vu) ;</li>
+        <li>si tu as acheté « Supprimer les pubs » ;</li>
+        <li>quelques compteurs pour doser les pubs (niveaux depuis la dernière vidéo, vidéos à récompense regardées aujourd'hui).</li>
+      </ul>
+      <p>Il n'y a pas de compte de jeu, pas de serveur à nous, et nous ne recevons jamais ces données. Elles peuvent être incluses dans les sauvegardes de l'appareil gérées par Apple ou Google, selon les réglages de ton système. « Réglages → Effacer la progression » efface les étoiles et les niveaux ; désinstaller le jeu efface tout.</p>
+    </section>
+    <section>
+      <h2>Publicités</h2>
+      <p>Le jeu affiche des pubs vidéo de <strong>Google AdMob</strong> (Google Ireland Limited pour les personnes dans l'Espace économique européen et en Suisse, Google LLC ailleurs) : une vidéo de temps en temps entre les niveaux, et une vidéo facultative que tu choisis de regarder pour obtenir 3 coups de pioche en plus. Pour afficher et mesurer les pubs et pour prévenir la fraude, Google peut collecter :</p>
+      <ul>
+        <li>l'identifiant publicitaire de l'appareil (IDFA sur iPhone et iPad, identifiant publicitaire sur Android), seulement si tu l'autorises ;</li>
+        <li>l'adresse IP et la position approximative qui en découle ;</li>
+        <li>des informations sur l'appareil (modèle, système d'exploitation, langue) ;</li>
+        <li>ta façon d'interagir avec les pubs (par exemple si une vidéo a été regardée jusqu'au bout).</li>
+      </ul>
+      <p>Comment Google utilise ces données : <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> · <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+      <p>Pour trouver une pub adaptée, AdMob peut transmettre la demande à d'autres réseaux publicitaires (médiation), qui peuvent collecter les mêmes types de données avec le même consentement :</p>
+      <ul>
+        <li><strong>Unity Ads</strong> : <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
+        <li><strong>Liftoff</strong> : <a href="https://liftoff.ai/privacy-policy/">liftoff.ai/privacy-policy</a></li>
+      </ul>
+      <p>Sans connexion Internet, le jeu fonctionne quand même, sans pubs.</p>
+    </section>
+    <section>
+      <h2>Tes choix</h2>
+      <ul>
+        <li><strong>En Europe et au Royaume-Uni</strong>, au premier lancement une fenêtre de Google te demande ton consentement. Si tu acceptes, les pubs peuvent être personnalisées. Si tu refuses, tu vois des pubs non personnalisées ou limitées et le jeu fonctionne exactement pareil. Tu peux changer ton choix à tout moment dans le jeu, depuis Réglages → Confidentialité et pubs.</li>
+        <li><strong>Sur iPhone et iPad</strong>, Apple demande si le jeu peut te suivre. Si tu refuses, les réseaux publicitaires ne reçoivent pas l'identifiant publicitaire. Tu peux changer cela dans les Réglages de l'appareil → Confidentialité et sécurité → Suivi.</li>
+        <li><strong>Sur Android</strong>, tu peux réinitialiser ou supprimer l'identifiant publicitaire dans les paramètres du téléphone, sous Google → Annonces.</li>
+      </ul>
+      <p>La base légale des pubs personnalisées est ton consentement (RGPD, art. 6.1.a).</p>
+    </section>
+    <section>
+      <h2>Achats</h2>
+      <p>« Supprimer les pubs » (plus de vidéos entre les niveaux) passe par l'App Store d'Apple ou Google Play. Nous ne recevons jamais tes données de paiement : savoir ce que tu as acheté sert seulement à le débloquer. Si tu changes d'appareil ou réinstalles le jeu, Réglages → Restaurer les achats te le rend.</p>
+    </section>
+    <section>
+      <h2>Autorisations</h2>
+      <p>Le jeu ne demande pas l'accès à la position, à l'appareil photo, au micro, aux contacts, aux photos ni à aucune autre donnée de l'appareil. Sur iPhone et iPad, la seule demande est celle du suivi décrite plus haut. La vibration utilise le retour haptique du système et ne demande aucune autorisation.</p>
+    </section>
+    <section>
+      <h2>Enfants</h2>
+      <p>Le jeu n'est pas destiné aux enfants de moins de 13 ans et nous ne collectons pas sciemment de données les concernant.</p>
+    </section>
+    <section>
+      <h2>Tes droits</h2>
+      <p>Si tu vis dans l'Union européenne, tu as le droit d'accéder à tes données, de les corriger et de les effacer, d'en limiter l'utilisation ou de t'y opposer, et de retirer ton consentement à tout moment. Comme nous ne gardons aucune donnée sur toi, pour les données publicitaires utilise les outils ci-dessus et les pages des réseaux publicitaires. Pour toute question, écris à <a href="mailto:mike7515.dev@gmail.com">mike7515.dev@gmail.com</a>. Tu peux aussi déposer une réclamation auprès de ton autorité de protection des données (en France : la CNIL, <a href="https://www.cnil.fr">cnil.fr</a> ; en Italie : Garante per la protezione dei dati personali, <a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+    </section>
+    <section>
+      <h2>Modifications</h2>
+      <p>Si cette page change, la date en haut est mise à jour.</p>
+    </section>
+</main>
+<footer><a href="support-fr.html">Assistance</a><span><a href="https://mike7515.github.io/">Michele Melluso</a></span></footer>
+</body>
+</html>
